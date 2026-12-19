@@ -23,8 +23,8 @@ JWT auth, search, filters, pagination and a stats dashboard. A shared contract t
 
 `Angular` `TypeScript` `RxJS` `ASP.NET Core` `EF Core` `Node.js` `Express` `SQLite` `Docker`
 
-### Ryvo Drive: self-drive car rental for Delhi NCR
-Next.js + PostgreSQL, UPI QR payments, admin panel. *(private)*
+### [Ryvo Drive](https://drive.ryvo.in): self-drive car rental for Delhi NCR
+**Live: [drive.ryvo.in](https://drive.ryvo.in)**. Next.js + PostgreSQL, UPI QR payments, admin panel. The code is private.
 
 Earlier projects (2022–2024): [github.com/vaibhavgup3003](https://github.com/vaibhavgup3003)
 
