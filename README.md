@@ -26,6 +26,8 @@ JWT auth, search, filters, pagination and a stats dashboard. A shared contract t
 ### Ryvo Drive: self-drive car rental for Delhi NCR
 Next.js + PostgreSQL, UPI QR payments, admin panel. *(private)*
 
+Earlier projects (2022–2024): [github.com/vaibhavgup3003](https://github.com/vaibhavgup3003)
+
 ---
 
 **Languages:** C · C++ · C# · TypeScript · Python · SQL
